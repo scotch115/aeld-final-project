@@ -1,7 +1,7 @@
 #######################
 # PATHFINDER AVIONICS #
 #######################
-PATHFINDER_VERSION = 'b35fb39e3b222af882743007bf6aac7305b4cf3b'
+PATHFINDER_VERSION = '58789b3896340b51ca5dc10ab2e43e5ac7a76786'
 # PATHFINDER_VERSION = 'main'
 PATHFINDER_SITE = 'git@github.com:scotch115/Pathfinder_Avionics.git'
 PATHFINDER_SITE_METHOD = git
